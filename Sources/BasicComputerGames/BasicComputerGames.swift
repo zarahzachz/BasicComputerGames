@@ -4,6 +4,8 @@
 @main
 struct BasicComputerGames {
     static func main() {
-        print("Hello, world!")
+        let game = Hello()
+        
+        game.run()
     }
 }

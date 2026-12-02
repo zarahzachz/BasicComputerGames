@@ -6,3 +6,9 @@
 //
 
 import Foundation
+
+struct Hello {
+    func run() {
+        print("Game title: Hello")
+    }
+}
